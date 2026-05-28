@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+/* Custom project fonts — files go in /public/fonts/ */
+@font-face {
+  font-family: 'Farabee';
+  src: url('/fonts/Farabee/Farabee Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Farabee';
+  src: url('/fonts/Farabee/Farabee Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Farabee';
+  src: url('/fonts/Farabee/Farabee Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Farabee';
+  src: url('/fonts/Farabee/Farabee Semibold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Farabee';
+  src: url('/fonts/Farabee/Farabee Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ScriptThinPen';
+  src: url('/fonts/Script Thin Pen/Script Thin pen.TTF') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme inline {
+  --color-beige: #E9C892;
+  --color-brown: #7D4C2C;
+  --color-dark-brown: #3D1A0A;
+  --color-olive: #7A7830;
+  --color-olive-light: #9A9840;
+  --color-dark-section: #3A3008;
+}
+
+:root {
+  --background: #E9C892;
+  --foreground: #3D1A0A;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #E9C892; }
+::-webkit-scrollbar-thumb { background: #7D4C2C; border-radius: 3px; }
+
+/* Admin panel — Farabee everywhere including form controls */
+.admin-panel,
+.admin-panel input,
+.admin-panel textarea,
+.admin-panel select,
+.admin-panel button {
+  font-family: 'Farabee', Georgia, serif;
+}
+
+.admin-panel input:not([type="checkbox"]):not([type="file"]):not([type="hidden"]):not([type="radio"]),
+.admin-panel textarea,
+.admin-panel select {
+  background-color: #E9C892;
+  color: #3D1A0A;
+}
+
+.admin-panel select option {
+  background-color: #E9C892;
+  color: #3D1A0A;
+}
+
+/* Salvador script font class — used for page hero titles like Галерея, О нас */
+.salvador-script {
+  font-family: 'Farabee', 'Cormorant Garamond', Georgia, serif;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+/* Arch card shape */
+.arch-shape {
+  border-radius: 50% 50% 0 0 / 30% 30% 0 0;
+  overflow: hidden;
+}
+
+/* Gallery arch card with border */
+.arch-card-bordered {
+  border-radius: 50% 50% 0 0 / 30% 30% 0 0;
+  overflow: hidden;
+  border: 2px solid #3D1A0A;
+}
+
+/* Wave footer divider */
+.wave-divider path {
+  fill: #3D1A0A;
+}
